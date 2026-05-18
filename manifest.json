@@ -1,0 +1,23 @@
+{
+  "name": "الآغا لقراءة الملفات",
+  "short_name": "الآغا",
+  "description": "تطبيق لقراءة ملفات JSON وعرض الأحاديث النبوية مع إمكانية البحث والمفضلة",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#1e3a2e",
+  "background_color": "#f0ede5",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1087/1087840.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1087/1087840.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
